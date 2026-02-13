@@ -1,0 +1,44 @@
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f5f5f5;
+  padding: 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  width: 100%;
+  max-width: 400px;
+}
+
+.box {
+  aspect-ratio: 1;
+  border: none;
+  border-radius: 4px;
+  font-size: 32px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 2px 2px 0px black;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.box:disabled {
+  cursor: not-allowed;
+}
+
+.box:hover:not(:disabled) {
+  transform: translate(-1px, -1px);
+  box-shadow: 3px 3px 0px black;
+}
+
+.box:active:not(:disabled) {
+  transform: translate(1px, 1px);
+  box-shadow: 1px 1px 0px black;
+}
